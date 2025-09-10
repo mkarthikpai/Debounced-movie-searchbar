@@ -5,9 +5,9 @@ const DATABASE_ID = import.meta.env.VITE_APPWRITE_DATABASE_ID;
 const COLLECTION_ID = import.meta.env.VITE_APPWRITE_COLLECTON_ID;
 
 const client = new Client()
-  // .setEndpoint("https://cloud.appwrite.io/v1")
   .setEndpoint("https://fra.cloud.appwrite.io/v1")
   .setProject(PROJECT_ID);
+// .setEndpoint("https://cloud.appwrite.io/v1")
 
 const database = new Databases(client);
 
